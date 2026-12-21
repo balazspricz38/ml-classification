@@ -7,4 +7,4 @@
 
 ## Data
 - Wine, AI4I 2020: loaded automatically from the UCI repository via `ucimlrepo`
-- VenueTypes, MunicipalityGrowth: download from the course Kaggle competitions and place the files in `data/`
+- VenueTypes, MunicipalityGrowth: downloaded from the course Kaggle competitions and placed in `data/`
