@@ -118,7 +118,7 @@ def build_pipeline(dataset, model, X, scale=None, log=False, smote=None, pca=Non
     if model == "knn":
         classifier = KNeighborsClassifier(**classifier_params)
     elif model == "lr":
-        classifier = LogisticRegression(max_iter=5000, **classifier_params)
+        classifier = LogisticRegression(max_iter=5000, random_state=RANDOM_STATE, **classifier_params)
     elif model == "rf":
         classifier = RandomForestClassifier(random_state=RANDOM_STATE, **classifier_params)
         
